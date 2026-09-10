@@ -1,7 +1,7 @@
 <h1 align="center">Hi there, I'm Vijaya Lakshmi Atluri 👋</h1>
 
 <p align="center">
-  <b>Data Analyst &nbsp;|&nbsp; Data Engineer &nbsp;|&nbsp; M.S. Computer Science @ UMKC</b><br/>
+  <b>Data Analyst &nbsp;|&nbsp; Data Engineer &nbsp;|&nbsp; Generative AI &nbsp;|&nbsp; M.S. Computer Science @ UMKC</b><br/>
   Kansas City, MO &nbsp;·&nbsp;
   <a href="https://linkedin.com/in/vijaya-atluri/">LinkedIn</a> &nbsp;·&nbsp;
   <a href="mailto:vijayalakshmiatluri2002@gmail.com">Email</a>
@@ -16,6 +16,7 @@ I'm a results-driven **Data Analyst** with hands-on experience building end-to-e
 - Reduced data error rates by **50%** through automated ETL quality pipelines
 - Built a **real-time AI surveillance dashboard** processing live video streams with deep learning
 - Trained ML models on EEG signal data achieving **90%+ accuracy**
+- Building **Generative AI** applications — RAG pipelines, hybrid search, and LLM agents — with LangChain and Groq
 - AWS-certified with experience across S3, Glue, EMR, Athena, Redshift, and SageMaker
 
 ---
@@ -28,6 +29,13 @@ I'm a results-driven **Data Analyst** with hands-on experience building end-to-e
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
+
+**Generative AI**
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat)
+![RAG](https://img.shields.io/badge/RAG-4B0082?style=flat)
+![Groq](https://img.shields.io/badge/Groq-F55036?style=flat)
+![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=flat)
 
 **Visualization**
 
@@ -54,6 +62,9 @@ I'm a results-driven **Data Analyst** with hands-on experience building end-to-e
 
 | Project | Description | Stack |
 |---|---|---|
+| [LLM Wiki SQL Agent](https://github.com/vijaya-842/LLM-WIKI-SQL-AGENT) | LLM agents that auto-document a PostgreSQL DB as a knowledge-graph wiki, then answer questions with wiki-grounded NL→SQL | Groq, Streamlit, PostgreSQL, Obsidian |
+| [Hybrid Search RAG](https://github.com/vijaya-842/Hybrid-Search-Rag) | RAG app combining FAISS semantic search + BM25 keyword search via Reciprocal Rank Fusion — [live demo](https://hybrid-search-rag-vijaya.streamlit.app) | LangChain, FAISS, BM25, Groq |
+| [AI Text Summarizer](https://github.com/vijaya-842/ai-text-summarizer) | Production Streamlit app summarizing PDFs/text with Stuff & Map-Reduce strategies — [live demo](https://vijaya-ai-summarizer.streamlit.app) | LangChain, Groq, Streamlit |
 | [Real-Time Surveillance Dashboard](https://github.com/vijaya-842/real-time-surveillance-dashboard) | AI-powered multi-object tracking with live heatmap dashboards | PyTorch, Faster R-CNN, Siamese Networks |
 | [Weather ETL Pipeline](https://github.com/vijaya-842/weather-etl-pipeline) | Automated daily ETL with Airflow DAGs and Docker | Airflow, Docker, Astronomer, Python |
 | [SmartCity Urban Analytics](https://github.com/vijaya-842/smartcity-urban-analytics) | 5M+ NYC records processed with PySpark | PySpark, NYC Open Data, Matplotlib |
@@ -79,7 +90,7 @@ I'm a results-driven **Data Analyst** with hands-on experience building end-to-e
 ---
 
 <p align="center">
-  <i>Open to <b>Data Analyst</b> and <b>Data Engineer</b> roles — let's connect!</i><br/>
+  <i>Open to <b>Data Analyst</b>, <b>Data Engineer</b>, and <b>Generative AI</b> roles — let's connect!</i><br/>
   <a href="https://linkedin.com/in/vijaya-atluri/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white"/>
   </a>
