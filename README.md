@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Data Analyst &nbsp;|&nbsp; Data Engineer &nbsp;|&nbsp; Generative AI &nbsp;|&nbsp; M.S. Computer Science @ UMKC</b><br/>
-  Kansas City, MO &nbsp;·&nbsp;
+  Houston, TX &nbsp;·&nbsp;
   <a href="https://linkedin.com/in/vijaya-atluri/">LinkedIn</a> &nbsp;·&nbsp;
   <a href="mailto:vijayalakshmiatluri2002@gmail.com">Email</a>
 </p>
